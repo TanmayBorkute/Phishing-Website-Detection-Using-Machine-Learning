@@ -19,7 +19,7 @@ app.py · train.py (UCI-327) · train_ai.py (PhiUSIIL) · features.py (UCI rules
     python tests/test_features.py
     python app.py          # http://localhost:5000   (Ctrl+K opens the command palette)
 
-## Honest notes (useful for the viva)
+## Honest notes 
 - Duplicates removed (UCI-327: 5,206 exact duplicates) so train and test never share a row.
 - PhiUSIIL artifact: every legitimate URL in it is a bare `https://www.<domain>` homepage, so https / www / path / query features (and even dot counts
   that include "www.") separate the classes perfectly but meaninglessly: 99.8% accuracy, yet `github.com/...` was flagged as phishing.
